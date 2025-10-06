@@ -53,15 +53,14 @@ function showMenu() {
       case "3":
         console.log("Saindo...");
         readlineInterface.close();
-        return; // encerra aqui
+        return;
+        
       default:
         console.log("Opção inválida");
     }
 
-    // volta a mostrar o menu
     showMenu();
   });
 }
 
-// inicia o loop
 showMenu();
