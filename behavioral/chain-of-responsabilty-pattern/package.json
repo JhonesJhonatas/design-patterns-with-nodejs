@@ -1,0 +1,13 @@
+{
+  "name": "chain-of-responsabilty-pattern",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
