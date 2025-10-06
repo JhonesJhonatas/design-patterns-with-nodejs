@@ -1,4 +1,4 @@
-[
+const data = [
   {
     "id": 1,
     "balance": "$2,642.58",
@@ -70,3 +70,5 @@
     "address": "297 Howard Alley, Alfarata, Ohio, 1842"
   }
 ]
+
+export { data };

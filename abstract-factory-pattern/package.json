@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "server": "node --watch src",
-    "web": "live-server --watch=src --open=src/index.html"
+    "server": "node src",
+    "web": "live-server --open=src/index.html"
   },
   "engines": {
     "node": "22.18.0"
