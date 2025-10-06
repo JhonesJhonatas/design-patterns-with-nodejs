@@ -1,0 +1,16 @@
+{
+  "name": "factory-pattern",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src"
+  },
+  "engines": {
+    "node": "22.18.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
